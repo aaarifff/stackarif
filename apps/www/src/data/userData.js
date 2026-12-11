@@ -47,7 +47,7 @@ const userLinks = [
     icon: "el:website",
   },
   {
-    title: "Docs",
+    title: "Stack UI",
     link: "https://stack-ui.vercel.app/",
     icon: "fluent-mdl2:website",
   },
