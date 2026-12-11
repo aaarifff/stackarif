@@ -87,12 +87,12 @@
       },
 
       {
-        "name": "Example Four",
-        "slug": "example-fours",
-        "url": "https://example.org",
-        "description": "A placeholder listing for list 3.",
-        "rating": null,
-        "featured": false,
+        "name": "Stack UI",
+        "slug": "stack-ui",
+        "url": "https://stack-ui.vercel.app/",
+        "description": "A custom UI for ready block ready to use in your applciation",
+        "rating": 8,
+        "featured": true,
         "favicon": ""
       }
     ]

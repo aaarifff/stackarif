@@ -48,7 +48,7 @@ const userLinks = [
   },
   {
     title: "Docs",
-    link: "https://stackarif-docs.vercel.app/",
+    link: "https://stack-ui.vercel.app/",
     icon: "fluent-mdl2:website",
   },
   {
